@@ -15,6 +15,7 @@
     <Description>FolderSizes - Display the sizes of subfolders in a directory</Description>
     <Copyright>Copyright (C) 2026 by Russ Le Blang</Copyright>
     <Nullable>enable</Nullable>
+    <ApplicationIcon>resources/foldersizes.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
